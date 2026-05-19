@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ccdv2cy2gdovr"]
+
+[ext_resource type="Script" uid="uid://ck61oet6j1snq" path="res://GAME/SCRIPTS/CLASS/class_player.gd" id="1_u50jq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3a8ik"]
+radius = 33.24154
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1395464589]
+script = ExtResource("1_u50jq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1490542409]
+shape = SubResource("CircleShape2D_3a8ik")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1707480657]
+position_smoothing_enabled = true
