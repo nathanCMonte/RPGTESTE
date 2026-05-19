@@ -2,10 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://ch02ot3vie6mx" path="res://GAME/SCENES/MAPS/map.tscn" id="1_5mkw7"]
 [ext_resource type="PackedScene" uid="uid://ct5lxqod4sfkq" path="res://GAME/SCENES/ENTITES/Warrior_body.tscn" id="2_5mkw7"]
+[ext_resource type="PackedScene" uid="uid://c53ab8ijd5bxg" path="res://GAME/SCENES/ENTITES/Lancer_body.tscn" id="2_13c57"]
 
 [node name="Node2D" type="Node2D" unique_id=1329526832]
 
 [node name="Node2D" parent="." unique_id=2118411832 instance=ExtResource("1_5mkw7")]
 
-[node name="Warrior" parent="." unique_id=1395464589 instance=ExtResource("2_5mkw7")]
+[node name="Lancer" parent="." unique_id=1395464589 instance=ExtResource("2_13c57")]
+position = Vector2(828, 405)
+
+[node name="Warrior" parent="." unique_id=2024190723 instance=ExtResource("2_5mkw7")]
 position = Vector2(1184, 608)
